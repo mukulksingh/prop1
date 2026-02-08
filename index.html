@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💘 Happy Proposal Day, Bettu ❤️ 💘</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; font-family: 'Poppins', sans-serif; }
+
+    body { background: linear-gradient(135deg, #ffd6e8, #ffe9f3, #ffffff); color: #d63384; }
+
+    nav {
+      position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(10px); display: flex; justify-content: center; gap: 20px;
+      padding: 12px; z-index: 1000;
+    }
+
+    nav a { text-decoration: none; color: #d63384; font-weight: 600; }
+
+    section { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 80px 20px 40px; }
+
+    h1, h2 { font-family: 'Great Vibes', cursive; }
+    h1 { font-size: 3rem; margin-bottom: 20px; }
+    h2 { font-size: 2.5rem; margin-bottom: 15px; }
+
+    p { max-width: 650px; font-size: 1.1rem; line-height: 1.6; }
+
+    button { margin-top: 20px; padding: 12px 26px; border: none; border-radius: 30px; background: #ff4d88; color: white; cursor: pointer; transition: .3s; }
+    button:hover { transform: scale(1.08); background: #ff1a66; }
+
+    .heart {
+      width: 90px;
+      height: 90px;
+      background: #ff1a66;
+      position: relative;
+      transform: rotate(-45deg);
+      animation: pulse 1.5s infinite;
+      margin-bottom: 20px;
+      border-radius: 20px 0 0 0;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      background: #ff1a66;
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -45px; left: 0; }
+    .heart::after { left: 45px; top: 0; }
+
+    @keyframes pulse { 0%,100% { transform: scale(1) rotate(-45deg);} 50% { transform: scale(1.15) rotate(-45deg);} }
+
+    .gallery { display: flex; gap: 15px; overflow-x: auto; padding: 20px; }
+    .gallery img { width: 200px; height: 250px; object-fit: cover; border-radius: 20px; }
+
+    .timeline { max-width: 700px; text-align: left; }
+    .timeline div { margin: 15px 0; padding: 15px; background: #fff0f6; border-radius: 12px; }
+
+    .letter { background: #fff0f6; padding: 25px; border-radius: 15px; max-width: 650px; }
+
+    .floating-heart { position: fixed; bottom: -40px; animation: floatUp 8s linear infinite; }
+    @keyframes floatUp { to { transform: translateY(-110vh); } }
+
+    footer { padding: 20px; text-align: center; }
+
+    /* Envelope Design */
+    .envelope {
+      width: 320px;
+      height: 200px;
+      background: #ffccd9;
+      position: relative;
+      border-radius: 14px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      overflow: hidden;
+    }
+
+    .flap {
+      position: absolute;
+      width: 0;
+      height: 0;
+      border-left: 160px solid transparent;
+      border-right: 160px solid transparent;
+      border-bottom: 100px solid #ff99bb;
+      top: 0;
+      transition: transform 0.6s ease;
+      transform-origin: top;
+    }
+
+    .paper {
+      position: absolute;
+      background: white;
+      width: 280px;
+      height: 170px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      text-align: center;
+      padding: 10px;
+      transition: transform 0.6s ease;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#home">🏠 Home</a>
+    <a href="#message">💌 Message</a>
+    <a href="#memories">📸 Memories</a>
+    <a href="#journey">✨ Journey</a>
+    <a href="#letter">💖 Letter</a>
+    <a href="#proposal">💍 Proposal</a>
+  </nav>
+
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5f9f1e6b60.mp3" type="audio/mpeg">
+  </audio>
+
+  <section id="home">
+    <div class="heart"></div>
+    <h1>Happy Proposal Day,<br> Bettu ❤️</h1>
+    <button onclick="scrollToSection('message')">Open My Heart</button>
+  </section>
+
+  <section id="message">
+    <h2>💌 My Love Message</h2>
+    <p>
+      Bettu, every moment with you is the most beautiful chapter of my life.
+      Your smile is my peace, your love is my strength, and your presence makes my world complete.
+      On this special day, I just want to say… I love you forever.
+    </p>
+  </section>
+
+  <section id="memories">
+    <h2>📸 Our Beautiful Memories Together</h2>
+    <div class="gallery">
+      <img src="https://picsum.photos/300/350" alt="Our Memory">
+    </div>
+  </section>
+
+  <section id="journey">
+    <h2>✨ Our Love Journey</h2>
+    <div class="timeline">
+      <div>💞 The day we first met — the beginning of forever.</div>
+      <div>🌸 Our first smile together — when love quietly started.</div>
+      <div>💍 Today — promising a lifetime of happiness.</div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <div class="envelope" onclick="openEnvelope()">
+      <div class="flap"></div>
+      <div class="paper" id="paperMsg">💌 Tap to open your love letter</div>
+    </div>
+    <h2>💖 A Letter For You</h2>
+    <div class="letter">
+      My dearest Bettu,<br><br>
+      Thank you for filling my life with love, laughter, and endless warmth.
+      Every heartbeat of mine whispers your name.
+      I promise to stand beside you, support you, and love you more with each passing day.<br><br>
+      Forever yours ❤️
+    </div>
+  </section>
+
+  <section id="proposal">
+    <h2 id="proposalText"></h2>
+    <button onclick="showYes()">Yes 💖</button>
+    <button onclick="showAlways()">Always Yes 💕</button>
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    ❤️ Made with endless love by your husband ❤️🌹
+  </footer>
+
+  <script>
+    function scrollToSection(id){ document.getElementById(id).scrollIntoView({behavior:'smooth'}); }
+
+    const text = "Bettu, will you always be my Proposal for the rest of my life?";
+    let i = 0;
+    function typeEffect(){ if(i < text.length){ document.getElementById('proposalText').innerHTML += text.charAt(i); i++; setTimeout(typeEffect, 60);} }
+    typeEffect();
+
+    function createHearts(count){
+      for(let i=0;i<count;i++){
+        const h=document.createElement('div');
+        h.className='floating-heart';
+        h.innerHTML='❤️';
+        h.style.left=Math.random()*100+'vw';
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),8000);
+      }
+    }
+
+    function showYes(){ document.getElementById('result').innerText="You made me the happiest person in the world! 💖"; createHearts(25); }
+    function openEnvelope(){
+      document.querySelector('.flap').style.transform = 'rotateX(180deg)';
+      const paper = document.getElementById('paperMsg');
+      paper.style.transform = 'translateY(-20px)';
+      paper.innerHTML = "My dearest Bettu 💖<br><br>You are the most beautiful part of my life. Every smile of yours gives me peace, and every moment with you feels like a dream come true. I promise to love you, care for you, and stay with you forever. ❤️<br><br>Forever yours 💌";
+    }
+
+    function showAlways(){ document.getElementById('result').innerText="Forever with you, my love! 💕"; createHearts(50); }
+  </script>
+
+</body>
+</html>
